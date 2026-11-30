@@ -7,14 +7,11 @@ class Solution {
         if(s.charAt(i)=='(')
         {
             lef_M++;
+            max=Math.max(lef_M,max);
         }
         else if(s.charAt(i)==')')
         {
             lef_M--;
-        }
-        if(lef_M>max)
-        {
-            max=lef_M;
         }
     }   
     return max;
