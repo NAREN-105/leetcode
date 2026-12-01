@@ -7,15 +7,11 @@ class Solution {
                 for (int k = i; k <= j; k++) {
                     as1.add(nums.get(k));
                 }
-                Map<Integer, Integer> m = new HashMap<>();
-                for (int mk : as1) {
-                    m.put(mk, m.getOrDefault(mk, 0) + 1);
+                Set<Integer>m=new HashSet<>();
+                for (int a : as1) {
+                    m.add(a);
                 }
-                int co = 0;
-                for (int pk : m.keySet()) {
-                    co++;
-                }
-            as.add(co);
+            as.add(m.size());
             }
         }
         int sum = 0;
