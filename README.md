@@ -74,6 +74,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/NAREN-105/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/NAREN-105/leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1816-truncate-sentence](https://github.com/NAREN-105/leetcode/tree/main/1816-truncate-sentence/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/NAREN-105/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/NAREN-105/leetcode/tree/main/1880-check-if-word-equals-summation-of-two-words/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/NAREN-105/leetcode/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/NAREN-105/leetcode/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
@@ -263,6 +264,7 @@
 | [1433-check-if-a-string-can-break-another-string](https://github.com/NAREN-105/leetcode/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/NAREN-105/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/NAREN-105/leetcode/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/NAREN-105/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/NAREN-105/leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/NAREN-105/leetcode/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
 | [2418-sort-the-people](https://github.com/NAREN-105/leetcode/tree/main/2418-sort-the-people/) | Easy |
@@ -524,6 +526,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1051-height-checker](https://github.com/NAREN-105/leetcode/tree/main/1051-height-checker/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/NAREN-105/leetcode/tree/main/1859-sorting-the-sentence/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
