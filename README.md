@@ -91,6 +91,7 @@
 | [2942-find-words-containing-character](https://github.com/NAREN-105/leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/NAREN-105/leetcode/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/NAREN-105/leetcode/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3019-number-of-changing-keys](https://github.com/NAREN-105/leetcode/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/NAREN-105/leetcode/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/NAREN-105/leetcode/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/NAREN-105/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
